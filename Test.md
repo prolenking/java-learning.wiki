@@ -10,6 +10,12 @@
 |:----    |:---|:----- |-----   |
 |1.0.0 |李智  |2018-08-07 |  2018-08-07|
 
+
+#测试方法：
+javalearning.javalearning.Test.Test.main
+
+
+下略，只做格式示范
 #### 请求URL:
 
 - http://localhost:8088/test/page/{id}
